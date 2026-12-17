@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="200" fill="#0b0c10"/><g transform="translate(66 60) scale(0.92)"><g fill="#F5A524">
+    <g id="umlaut-voxels">
+      <g id="left-voxel">
+        <path d="M586 189 653 228 586 267 519 228Z" />
+        <path d="M513 237 579 276 579 351 513 312Z" />
+        <path d="M592 276 658 237 658 312 592 351Z" />
+      </g>
+      <g id="right-voxel">
+        <path d="M774 189 841 228 774 267 707 228Z" />
+        <path d="M701 237 767 276 767 351 701 312Z" />
+        <path d="M780 276 846 237 846 312 780 351Z" />
+      </g>
+    </g>
+    <g id="letters">
+      <path id="letter-o" fill-rule="evenodd" d="M650 358C790 358 900 466 900 607S790 856 650 856 400 748 400 607 510 358 650 358ZM650 485C583 485 530 537 530 607S583 730 650 730 766 677 766 607 717 485 650 485Z" />
+      <path id="letter-d" fill-rule="evenodd" d="M85 366H287C430 366 530 464 530 606S430 847 287 847H85ZM216 490V722H280C345 722 390 675 390 606S345 490 280 490Z" />
+    </g>
+  </g>
+</g></svg>
